@@ -168,5 +168,7 @@ published DOI will be added here once available.
 
 ## License
 
-No license file is included yet. Until one is added, all rights are reserved — if you want
-to reuse this, please get in touch.
+This repository is released under the MIT License. The accompanying manuscript text and figures are copyright of the publishing journal upon acceptance and are not covered by this license.
+
+##  Contact
+Diamantis Almpantis — diamantis.almpantis@energy.lth.se Department of Energy Sciences, Lund University
