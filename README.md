@@ -165,10 +165,10 @@ for the three sites will work, as long as the sheet names and column order match
 If you use this code, please cite the accompanying paper:
 
 > D. Almpantis, M.H. Fouladfar, H. Davidsson, M. Andersson. "Degradation-aware electrical–thermal supervision of direct-coupled
-PV–PEM electrolysis: From memoryless rules to deep reinforcement learning" Solar Advances, 2026.
+PV–PEM electrolysis: From memoryless rules to deep reinforcement learning" Solar Advances, 2026, https://doi.org/10.1016/j.seja.2026.100162.
 
 ```bibtex
-@misc{Almpantis2026PVPEMSimulink,
+@misc{Almpantis2026DegradationAware,
   author = {Almpantis, Diamantis and Fouladfar, Mohammad Hossein and Davidsson, Henrik and Andersson, Martin},
   title  = {Degradation-aware electrical–thermal supervision of direct-coupled
 PV–PEM electrolysis: From memoryless rules to deep reinforcement learning},
