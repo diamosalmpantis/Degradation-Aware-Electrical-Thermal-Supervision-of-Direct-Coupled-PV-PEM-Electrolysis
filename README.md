@@ -162,9 +162,20 @@ for the three sites will work, as long as the sheet names and column order match
 
 ## Citation
 
-This code accompanies a manuscript under review at *Solar Energy Advances*
-(SEJA-D-26-00084). Please check the repository for an updated reference before citing; the
-published DOI will be added here once available.
+If you use this code, please cite the accompanying paper:
+
+> D. Almpantis, M.H. Fouladfar, H. Davidsson, M. Andersson. "Degradation-aware electrical–thermal supervision of direct-coupled
+PV–PEM electrolysis: From memoryless rules to deep reinforcement learning" Solar Advances, 2026.
+
+```bibtex
+@misc{Almpantis2026PVPEMSimulink,
+  author = {Almpantis, Diamantis and Fouladfar, Mohammad Hossein and Davidsson, Henrik and Andersson, Martin},
+  title  = {Degradation-aware electrical–thermal supervision of direct-coupled
+PV–PEM electrolysis: From memoryless rules to deep reinforcement learning},
+  year   = {2026},
+  url    = {https://doi.org/10.1016/j.seja.2026.100162}
+}
+```
 
 ## License
 
